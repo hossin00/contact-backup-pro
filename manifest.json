@@ -1,0 +1,27 @@
+{
+  "name": "Contact Backup Pro",
+  "short_name": "Contact",
+  "description": "Export and backup contacts locally. No cloud.",
+  "start_url": "/contact-backup-pro/",
+  "scope": "/contact-backup-pro/",
+  "display": "standalone",
+  "background_color": "#080f08",
+  "theme_color": "#22c55e",
+  "categories": [
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "/contact-backup-pro/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/contact-backup-pro/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
